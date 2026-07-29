@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NUUD | A Better You Starts With Better Water</title>
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400&family=Helvetica+Neue:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://db.onlinewebfonts.com/c/106ccd1b14f16971c332e309cec7d90b?family=Font" rel="stylesheet" type="text/css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="promo-strip">
+    <div class="promo-track">
+      <span>Free Shipping On All Orders</span>
+      <span class="promo-highlight">Up to 45% Off On Now</span>
+      <span>Free Shipping On All Orders</span>
+      <span class="promo-highlight">Up to 45% Off On Now</span>
+      <span>Free Shipping On All Orders</span>
+      <span class="promo-highlight">Up to 45% Off On Now</span>
+      <span>Free Shipping On All Orders</span>
+      <span class="promo-highlight">Up to 45% Off On Now</span>
+      <span>Free Shipping On All Orders</span>
+      <span class="promo-highlight">Up to 45% Off On Now</span>
+      <span>Free Shipping On All Orders</span>
+      <span class="promo-highlight">Up to 45% Off On Now</span>
+      <span>Free Shipping On All Orders</span>
+      <span class="promo-highlight">Up to 45% Off On Now</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="topbar">
+      <a href="#" class="brand">
+        <img src="assets/icons/logo.png"
+             alt="NUUD"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <span style="display:none;">NUUD</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#">Filtered Showerhead</a>
+        <a href="#">Replacement Filter</a>
+        <a href="#">Water Quality</a>
+        <a href="#">How To Install</a>
+        <a href="#">Ambassador Program</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" aria-label="Account">
+          <img src="assets/icons/account.svg" alt="Account">
+        </a>
+        <a href="#" aria-label="Cart">
+          <img src="assets/icons/cart.svg" alt="Cart">
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="side-nav" id="sideNav">
+    <button class="side-nav-close" id="sideNavClose">✕</button>
+    <a href="#">Showerhead</a>
+    <a href="#">Replacement Filter</a>
+    <a href="#">Water Quality</a>
+    <a href="#">How To Install</a>
+    <a href="#">Ambassador</a>
+  </nav>
+
+  <div class="sale-timer">
+    <div class="sale-timer-row">
+      <span class="sale-timer-label">LIMITED-TIME SALE ENDS IN:</span>
+      <span class="sale-timer-clock">00:00:00</span>
+    </div>
+  </div>
+
+  <section class="intro">
+    <div class="intro-wrap">
+      <div class="intro-copy">
+        <div class="intro-copy-inner">
+          <h2 class="intro-heading">Cleaner Water.<br>Healthier Skin.<br>Healthier Hair.</h2>
+          <p class="intro-text">NUUD filters chlorine &amp; heavy metals from your shower water.</p>
+          <a href="#" class="pill-btn">Shop Filtered Showerhead</a>
+        </div>
+      </div>
+      <div class="intro-media">
+        <img src="assets/images/hero.jpeg" alt="NUUD Filtered Showerhead">
+      </div>
+    </div>
+  </section>
+
+  <section class="shop">
+    <div class="shop-head">
+      <div>
+        <h2>Style How You Shower</h2>
+        <p>Choose the finish that feels right for your space.</p>
+      </div>
+      <a href="#" class="shop-head-link">
+        View All Products
+        <svg width="18" height="12" viewBox="0 0 20 12" fill="none">
+          <path d="M1 6h12M8 1l6 5-6 5" stroke="#A1BECF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="shop-grid">
+
+      <div>
+        <div class="shop-media" id="shopMediaWrap">
+          <img id="shopMainImg"
+            src="assets/images/chrome.jpeg"
+            alt="NO1 Filtered Showerhead">
+          <div class="shop-tag" id="shopTag">Chrome</div>
+        </div>
+      </div>
+
+      <div class="shop-details">
+        <h3 class="shop-title">NO1 Filtered Showerhead</h3>
+        <div class="rating">
+          <div class="rating-stars">
+            <span class="star-icon">&#9733;</span>
+            <span class="star-icon">&#9733;</span>
+            <span class="star-icon">&#9733;</span>
+            <span class="star-icon">&#9733;</span>
+            <span class="star-icon">&#9733;</span>
+          </div>
+          <span class="rating-count">222 Reviews</span>
+        </div>
+        <div class="price-row">
+          <span class="price-now">$99</span>
+          <span class="price-was">$178</span>
+        </div>
+
+        <div class="color-label">Color: <span id="colorName">Chrome</span></div>
+        <div class="color-list" id="colorList">
+          <div class="color-item active"
+               data-color="Chrome"
+               data-img="assets/images/chrome.jpeg"
+               data-fallback="assets/images/chrome.jpeg">
+            <img src="assets/images/chrome-thumb.jpeg" alt="Chrome">
+            <svg class="color-check" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 18 18" fill="none">
+              <path d="M8.997 17.335C13.6 17.335 17.33 13.604 17.33 9.001 17.33 4.399 13.6.668 8.997.668 4.395.668.664 4.399.664 9.001c0 4.602 3.731 8.334 8.333 8.334Zm4.548-10.453L8.164 12.263l-3.506-3.506 1.178-1.178 2.328 2.328 4.202-4.202 1.179 1.178Z" fill="#A1BECF"/>
+            </svg>
+          </div>
+          <div class="color-item"
+               data-color="Black"
+               data-img="assets/images/black.jpeg"
+               data-fallback="assets/images/black.jpeg">
+            <img src="assets/images/black-thumb.jpeg" alt="Black">
+            <svg class="color-check" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 18 18" fill="none">
+              <path d="M8.997 17.335C13.6 17.335 17.33 13.604 17.33 9.001 17.33 4.399 13.6.668 8.997.668 4.395.668.664 4.399.664 9.001c0 4.602 3.731 8.334 8.333 8.334Zm4.548-10.453L8.164 12.263l-3.506-3.506 1.178-1.178 2.328 2.328 4.202-4.202 1.179 1.178Z" fill="#A1BECF"/>
+            </svg>
+          </div>
+          <div class="color-item"
+               data-color="Brushed Nickel"
+               data-img="assets/images/nickel.jpeg"
+               data-fallback="assets/images/nickel.jpeg">
+            <img src="assets/images/nickel-thumb.jpeg" alt="Brushed Nickel">
+            <svg class="color-check" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 18 18" fill="none">
+              <path d="M8.997 17.335C13.6 17.335 17.33 13.604 17.33 9.001 17.33 4.399 13.6.668 8.997.668 4.395.668.664 4.399.664 9.001c0 4.602 3.731 8.334 8.333 8.334Zm4.548-10.453L8.164 12.263l-3.506-3.506 1.178-1.178 2.328 2.328 4.202-4.202 1.179 1.178Z" fill="#A1BECF"/>
+            </svg>
+          </div>
+          <div class="color-item"
+               data-color="Brushed Brass"
+               data-img="assets/images/brass.jpeg"
+               data-fallback="assets/images/brass.jpeg">
+            <img src="assets/images/brass-thumb.jpeg" alt="Brushed Brass">
+            <svg class="color-check" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 18 18" fill="none">
+              <path d="M8.997 17.335C13.6 17.335 17.33 13.604 17.33 9.001 17.33 4.399 13.6.668 8.997.668 4.395.668.664 4.399.664 9.001c0 4.602 3.731 8.334 8.333 8.334Zm4.548-10.453L8.164 12.263l-3.506-3.506 1.178-1.178 2.328 2.328 4.202-4.202 1.179 1.178Z" fill="#A1BECF"/>
+            </svg>
+          </div>
+        </div>
+
+        <p class="shop-desc">NUUD turns your daily rinse into a beauty ritual. Our triple-filtration system tackles the hidden irritants in tap water that mess with your skin and hair.</p>
+
+        <div class="perk-list">
+          <div class="perk-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M8.997 17.335C13.6 17.335 17.33 13.604 17.33 9.001 17.33 4.399 13.6.668 8.997.668 4.395.668.664 4.399.664 9.001c0 4.602 3.731 8.334 8.333 8.334Zm4.548-10.453L8.164 12.263l-3.506-3.506 1.178-1.178 2.328 2.328 4.202-4.202 1.179 1.178Z" fill="#A1BECF"/>
+            </svg>
+            <span>Calms sensitive skin, helps reduce acne, eczema and irritation</span>
+          </div>
+          <div class="perk-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M8.997 17.335C13.6 17.335 17.33 13.604 17.33 9.001 17.33 4.399 13.6.668 8.997.668 4.395.668.664 4.399.664 9.001c0 4.602 3.731 8.334 8.333 8.334Zm4.548-10.453L8.164 12.263l-3.506-3.506 1.178-1.178 2.328 2.328 4.202-4.202 1.179 1.178Z" fill="#A1BECF"/>
+            </svg>
+            <span>Strengthens hair, fights breakage and clears product buildup</span>
+          </div>
+          <div class="perk-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M8.997 17.335C13.6 17.335 17.33 13.604 17.33 9.001 17.33 4.399 13.6.668 8.997.668 4.395.668.664 4.399.664 9.001c0 4.602 3.731 8.334 8.333 8.334Zm4.548-10.453L8.164 12.263l-3.506-3.506 1.178-1.178 2.328 2.328 4.202-4.202 1.179 1.178Z" fill="#A1BECF"/>
+            </svg>
+            <span>3 pressure modes = spa experience, every time</span>
+          </div>
+        </div>
+
+        <a href="#" class="shop-cta">Shop Filtered Showerhead</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature">
+    <div class="feature-inner">
+      <div class="feature-photos">
+        <img class="photo-a" src="assets/images/feature-1.jpeg" alt="Shower lifestyle">
+        <img class="photo-b" src="assets/images/feature-2.jpeg" alt="Shower lifestyle">
+        <img class="photo-c" src="assets/images/feature-3.jpeg" alt="Shower lifestyle">
+      </div>
+      <div class="feature-copy-wrap">
+        <div class="feature-copy">
+          <h3 class="feature-heading">
+            <span>Your Shower Is</span>
+            <span>Sabotaging Your Hair</span>
+            <span>&amp; Skin</span>
+          </h3>
+          <p>Tap water is full of chlorine and heavy metals that strip natural oils, dull your hair, and irritate your skin.</p>
+          <p><strong>NUUD's triple-filtration system</strong> removes those toxins which protects your hair, preserves color, and calms your skin!<br><br>Stronger strands. Glowing skin. Every shower.</p>
+          <a href="#" class="feature-cta">Shop Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="reviews">
+    <div class="reviews-inner">
+      <div class="reviews-head">
+        <div class="reviews-head-left">
+          <h2 class="reviews-title">Customer Testimonials</h2>
+          <div class="reviews-subtitle">
+            <p>Healthier skin and Hair starts here.</p>
+            <div class="reviews-rating">
+              <div class="reviews-stars-wrap">
+                <span class="reviews-badge">
+                  <span class="badge-inner">
+                    <span class="rating-stars">
+                      <span class="star-icon">&#9733;</span>
+                      <span class="star-icon">&#9733;</span>
+                      <span class="star-icon">&#9733;</span>
+                      <span class="star-icon">&#9733;</span>
+                      <span class="star-icon">&#9733;</span>
+                      <span style="margin-top:2px;color:#393931">222 Reviews</span>
+                    </span>
+                  </span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reviews-head-right">
+          <a href=""></a>
+          <div class="reviews-link">
+            <span class="reviews-link-text">View More Reviews
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="reviews-arrow">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-track"><div class="slider-thumb" id="sliderThumb"></div></div>
+
+      <div class="slider-wrap" id="sliderWrap">
+        <div class="swiper reviewSlider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide clip-slide">
+              <video src="assets/videos/review-1.mp4" poster="assets/videos/review-1-poster.jpeg" muted loop playsinline></video>
+              <div class="clip-overlay clip-controls">
+                <img src="assets/icons/play.svg" class="play-icon">
+                <img src="assets/icons/speaker.svg" class="mute-icon">
+              </div>
+            </div>
+            <div class="swiper-slide clip-slide">
+              <video src="assets/videos/review-2.mp4" poster="assets/videos/review-2-poster.jpeg" muted loop playsinline></video>
+              <div class="clip-overlay clip-controls">
+                <img src="assets/icons/play.svg" class="play-icon">
+                <img src="assets/icons/speaker.svg" class="mute-icon">
+              </div>
+            </div>
+            <div class="swiper-slide clip-slide">
+              <video src="assets/videos/review-3.mp4" poster="assets/videos/review-3-poster.jpeg" muted loop playsinline></video>
+              <div class="clip-overlay clip-controls">
+                <img src="assets/icons/play.svg" class="play-icon">
+                <img src="assets/icons/speaker.svg" class="mute-icon">
+              </div>
+            </div>
+            <div class="swiper-slide clip-slide">
+              <video src="assets/videos/review-4.mp4" poster="assets/videos/review-4-poster.jpeg" muted loop playsinline></video>
+              <div class="clip-overlay clip-controls">
+                <img src="assets/icons/play.svg" class="play-icon">
+                <img src="assets/icons/speaker.svg" class="mute-icon">
+              </div>
+            </div>
+            <div class="swiper-slide clip-slide">
+              <video src="assets/videos/review-5.mp4" poster="assets/videos/review-5-poster.jpeg" muted loop playsinline></video>
+              <div class="clip-overlay clip-controls">
+                <img src="assets/icons/play.svg" class="play-icon">
+                <img src="assets/icons/speaker.svg" class="mute-icon">
+              </div>
+            </div>
+            <div class="swiper-slide clip-slide">
+              <video src="assets/videos/review-6.mp4" poster="assets/videos/review-6-poster.jpeg" muted loop playsinline></video>
+              <div class="clip-overlay clip-controls">
+                <img src="assets/icons/play.svg" class="play-icon">
+                <img src="assets/icons/speaker.svg" class="mute-icon">
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+        <div class="slider-arrows">
+          <button class="arrow-btn" id="arrowPrev"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+          <button class="arrow-btn" id="arrowNext"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="report">
+    <div class="report-inner">
+      <div class="report-box">
+        <h2>What's Really in Your Shower Water?</h2>
+        <p>Most tap water contains chemicals like chlorine, lead, and other hidden contaminants.<br>
+          Get your <strong>free local water report</strong> and find out what you're being exposed to—daily.</p>
+
+        <input type="email" class="field-input" placeholder="Enter your email address" required>
+        <div class="field-row">
+          <input type="text" class="field-input" placeholder="Enter your name">
+          <input type="text" class="field-input" placeholder="Enter Zip code" maxlength="5">
+        </div>
+        <button class="report-submit" id="reportSubmitBtn">Get free water report</button>
+        <span id="reportMsg" style="display:block;margin-top:10px;font-size:13px;color:#393931;font-weight:600;text-transform:uppercase;"></span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-cols">
+
+        <div class="footer-col footer-col-brand">
+          <img class="footer-brand-logo"
+               src="assets/icons/footer-logo.png"
+               alt="NUUD"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+          <div class="footer-social">
+            <a href="https://www.tiktok.com/@livenuud" target="_blank" rel="noreferrer" aria-label="TikTok">
+              <svg viewBox="0 0 2859 3333" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+                <path d="M2081 0c55 473 319 755 778 785v532c-266 26-499-61-770-225v995c0 1264-1378 1659-1932 753-356-583-138-1606 1004-1647v561c-87 14-180 36-265 65-254 86-398 247-358 531 77 544 1075 705 992-358V1h551z" fill="#fff"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/livenuud" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.33 5.87a1.208 1.208 0 0 1-1.2-1.197 1.215 1.215 0 0 1 1.207-1.212c.649.002 1.198.55 1.202 1.2.005.659-.547 1.21-1.21 1.209Zm-5.332 9.273c-2.828 0-5.128-2.297-5.14-5.134-.013-2.83 2.31-5.148 5.148-5.138a5.126 5.126 0 0 1 5.124 5.137 5.14 5.14 0 0 1-5.133 5.135Zm-.01-1.808a3.343 3.343 0 0 0 3.342-3.324 3.348 3.348 0 0 0-3.325-3.34 3.343 3.343 0 0 0-3.34 3.324 3.34 3.34 0 0 0 3.324 3.34ZM1.787 9.997h.038c0 1.052-.018 2.104.007 3.154.015.652.048 1.311.16 1.953.259 1.484 1.12 2.454 2.597 2.845.737.195 1.492.215 2.243.222 2.11.016 4.219.017 6.328-.002a11.723 11.723 0 0 0 1.952-.162c1.483-.265 2.451-1.13 2.834-2.61.214-.821.218-1.663.225-2.5.018-1.931.02-3.863-.002-5.793-.008-.725-.042-1.458-.16-2.171-.25-1.502-1.116-2.488-2.614-2.878-.82-.213-1.663-.218-2.5-.225-1.93-.018-3.861-.02-5.793.002-.724.008-1.456.047-2.17.16-1.4.224-2.388 1-2.81 2.382a6.122 6.122 0 0 0-.247 1.519c-.056 1.367-.062 2.736-.088 4.104ZM20 7.143v5.715c-.01.104-.024.208-.031.313-.044.658-.056 1.32-.137 1.975-.117.95-.44 1.833-1.019 2.607-1.072 1.433-2.57 2.03-4.296 2.164-.446.035-.895.055-1.343.083H6.786c-.092-.01-.183-.028-.274-.034-.473-.03-.95-.04-1.421-.092-1.032-.114-1.998-.424-2.84-1.051C.812 17.748.215 16.247.084 14.514c-.033-.419-.056-.84-.083-1.26V6.746c.014-.157.025-.314.04-.47.067-.63.08-1.27.21-1.887C.638 2.56 1.686 1.245 3.44.532c.932-.379 1.919-.46 2.913-.49.263-.008.526-.028.79-.042h5.714c.09.01.183.024.274.03.671.045 1.347.054 2.014.14 1.044.133 2.002.507 2.823 1.191 1.31 1.094 1.833 2.555 1.948 4.202.037.526.056 1.053.084 1.58Z" fill="#fff" fill-rule="evenodd"/>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/livenuud" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18.896 0H1.104C.494 0 0 .494 0 1.104v17.793C0 19.506.494 20 1.104 20h9.58v-7.745H8.076V9.237h2.606V7.01c0-2.583 1.578-3.99 3.883-3.99 1.104 0 2.052.082 2.329.119v2.7h-1.598c-1.254 0-1.496.597-1.496 1.47v1.928h2.989l-.39 3.018h-2.6V20h5.098c.608 0 1.102-.494 1.102-1.104V1.104C20 .494 19.506 0 18.896 0Z" fill="#fff" fill-rule="evenodd"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Science</a></li>
+            <li><a href="#">Reviews</a></li>
+            <li><a href="#">Ambassador</a></li>
+            <li><a href="#">How To Install</a></li>
+            <li><a href="#">NUUD Commitment</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Shop</div>
+          <ul class="footer-links">
+            <li><a href="#">Filtered Showerhead</a></li>
+            <li><a href="#">Replacement Filter</a></li>
+            <li><a href="#">Water Quality</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col-legal">
+          <div class="footer-col-title">Legal</div>
+          <ul class="footer-links">
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Subscriptions Policy</a></li>
+            <li><a href="#">Terms Of Services</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Warranty Information</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col-subscribe">
+          <div class="footer-col-title">Subscribe To Newsletter</div>
+          <input type="email" class="subscribe-input" placeholder="Enter Email">
+          <button class="subscribe-btn">Subscribe Newsletter</button>
+        </div>
+
+      </div>
+
+      <div class="footer-copyright">©2026, NUUD</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
